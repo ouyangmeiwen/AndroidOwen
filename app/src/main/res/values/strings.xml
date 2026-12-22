@@ -1,0 +1,31 @@
+<resources>
+    <color name="ink">#183B34</color>
+    <string name="app_name">小步清单</string>
+    <string name="add">＋  新建任务</string>
+    <string name="edit">编辑</string>
+    <string name="all">全部</string>
+    <string name="pending">待办</string>
+    <string name="done">已完成</string>
+    <string name="progress">已完成  %1$d / %2$d     ·     还剩 %3$d 项</string>
+    <string name="empty">从一件小事开始，点击下方新建任务。</string>
+    <string name="no_pending">没有待办任务</string>
+    <string name="no_done">还没有已完成的任务</string>
+    <string name="create">新建任务</string>
+    <string name="modify">编辑任务</string>
+    <string name="hint">输入任务内容</string>
+    <string name="required">请输入任务内容</string>
+    <string name="save">保存</string>
+    <string name="delete">删除</string>
+    <string name="confirm">确认删除？</string>
+    <string name="error">数据库操作失败，请重试</string>
+    <color name="green">#116654</color>
+    <color name="muted">#526C66</color>
+    <style name="Tab" parent="@android:style/Widget.Material.Button.Borderless">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textColor">@color/green</item>
+        <item name="android:background">@drawable/tab</item>
+    </style>
+</resources>
+
